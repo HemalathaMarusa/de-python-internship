@@ -1,6 +1,6 @@
 # Python Data Engineering Internship
 
-This repository contains my Python Data Engineering internship tasks and exercises.
+This repository contains my Python Data Engineering projects and assignments.
 
 ## Week 1
 - Python environment setup
